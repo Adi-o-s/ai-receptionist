@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Stitch "Monochrome Chrome / Slate & Ink" — light only, per the design exports.
+   Page is a faint off-white (#f9f9ff); cards are stark white to pop off it.
+   Color appears only in status, never as chrome. */
+
+:root {
+  --background: 240 100% 99%; /* #f9f9ff off-white page */
+  --card: 0 0% 100%; /* white surfaces */
+  --foreground: 222 47% 11%; /* slate-900 ink */
+  --primary: 222 47% 11%;
+  --primary-foreground: 210 40% 98%;
+  --accent: 222 47% 11%;
+  --accent-foreground: 210 40% 98%;
+  --muted: 210 40% 96%;
+  --muted-foreground: 215 16% 47%;
+  --border: 214 32% 91%;
+  --ring: 215 16% 47%;
+  --destructive: 0 84% 60%;
+  --success: 142 71% 45%;
+  --radius: 0.625rem;
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: var(--font-sans);
+}
